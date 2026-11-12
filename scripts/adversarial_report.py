@@ -10,6 +10,8 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+import utils.transport
+import utils.session
 RESULT_RE = re.compile(r"^ADVERSARIAL_RESULT:(\{.*\})\s*$")
 SUITE_RE = re.compile(r"^ADVERSARIAL_SUITE:(\{.*\})\s*$")
 TEST_OK_RE = re.compile(r"^test (\S+) \.\.\. ok$")
